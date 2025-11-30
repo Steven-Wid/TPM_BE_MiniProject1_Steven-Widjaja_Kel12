@@ -1,0 +1,203 @@
+{
+  "books": [
+    {
+      "id": "1",
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "genre": "classic",
+      "pages": 218,
+      "rating": 4.5,
+      "year": 1925,
+      "description": "A story of wealth, love, and the American Dream in the 1920s."
+    },
+    {
+      "id": "2",
+      "title": "Dune",
+      "author": "Frank Herbert",
+      "genre": "sci-fi",
+      "pages": 412,
+      "rating": 4.8,
+      "year": 1965,
+      "description": "Epic science fiction set in a distant future amidst a feudal interstellar society."
+    },
+    {
+      "id": "3",
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "genre": "romance",
+      "pages": 432,
+      "rating": 4.7,
+      "year": 1813,
+      "description": "A romantic novel of manners that depicts the emotional development of protagonist Elizabeth Bennet."
+    },
+    {
+      "id": "4",
+      "title": "The Hobbit",
+      "author": "J.R.R. Tolkien",
+      "genre": "fantasy",
+      "pages": 310,
+      "rating": 4.9,
+      "year": 1937,
+      "description": "A fantasy novel about the adventures of hobbit Bilbo Baggins."
+    },
+    {
+      "id": "5",
+      "title": "The Martian",
+      "author": "Andy Weir",
+      "genre": "sci-fi",
+      "pages": 369,
+      "rating": 4.6,
+      "year": 2011,
+      "description": "An astronaut becomes stranded on Mars and must survive alone."
+    },
+    {
+      "id": "6",
+      "title": "1984",
+      "author": "George Orwell",
+      "genre": "dystopian",
+      "pages": 328,
+      "rating": 4.8,
+      "year": 1949,
+      "description": "A dystopian social science fiction novel about totalitarian regime."
+    },
+    {
+      "id": "1764492449073",
+      "title": "tes",
+      "author": "tes",
+      "genre": "sci-fi",
+      "pages": 123,
+      "rating": 4.2,
+      "year": 2000,
+      "description": "tes"
+    }
+  ],
+  "userPreferences": [
+    {
+      "id": "1764487988084",
+      "favoriteGenres": [
+        "dystopian"
+      ],
+      "maxPages": 400,
+      "minRating": 4,
+      "readBooks": [],
+      "submittedAt": "2025-11-30T07:33:08.084Z"
+    },
+    {
+      "id": "1764492652749",
+      "favoriteGenres": [
+        "fantasy"
+      ],
+      "maxPages": 400,
+      "minRating": 4,
+      "readBooks": [],
+      "submittedAt": "2025-11-30T08:50:52.749Z"
+    },
+    {
+      "id": "1764492659670",
+      "favoriteGenres": [
+        "sci-fi",
+        "fantasy"
+      ],
+      "maxPages": 400,
+      "minRating": 4,
+      "readBooks": [],
+      "submittedAt": "2025-11-30T08:50:59.670Z"
+    },
+    {
+      "id": "1764492664106",
+      "favoriteGenres": [
+        "fantasy"
+      ],
+      "maxPages": 400,
+      "minRating": 4,
+      "readBooks": [],
+      "submittedAt": "2025-11-30T08:51:04.106Z"
+    }
+  ],
+  "recommendations": [
+    {
+      "id": "1764487988084",
+      "recommendations": [
+        {
+          "id": "6",
+          "title": "1984",
+          "author": "George Orwell",
+          "genre": "dystopian",
+          "pages": 328,
+          "rating": 4.8,
+          "year": 1949,
+          "description": "A dystopian social science fiction novel about totalitarian regime."
+        }
+      ],
+      "generatedAt": "2025-11-30T07:33:08.117Z"
+    },
+    {
+      "id": "1764492652749",
+      "recommendations": [
+        {
+          "id": "4",
+          "title": "The Hobbit",
+          "author": "J.R.R. Tolkien",
+          "genre": "fantasy",
+          "pages": 310,
+          "rating": 4.9,
+          "year": 1937,
+          "description": "A fantasy novel about the adventures of hobbit Bilbo Baggins."
+        }
+      ],
+      "generatedAt": "2025-11-30T08:50:52.749Z"
+    },
+    {
+      "id": "1764492659670",
+      "recommendations": [
+        {
+          "id": "4",
+          "title": "The Hobbit",
+          "author": "J.R.R. Tolkien",
+          "genre": "fantasy",
+          "pages": 310,
+          "rating": 4.9,
+          "year": 1937,
+          "description": "A fantasy novel about the adventures of hobbit Bilbo Baggins."
+        },
+        {
+          "id": "5",
+          "title": "The Martian",
+          "author": "Andy Weir",
+          "genre": "sci-fi",
+          "pages": 369,
+          "rating": 4.6,
+          "year": 2011,
+          "description": "An astronaut becomes stranded on Mars and must survive alone."
+        },
+        {
+          "id": "1764492449073",
+          "title": "tes",
+          "author": "tes",
+          "genre": "sci-fi",
+          "pages": 123,
+          "rating": 4.2,
+          "year": 2000,
+          "description": "tes"
+        }
+      ],
+      "generatedAt": "2025-11-30T08:50:59.671Z"
+    },
+    {
+      "id": "1764492664106",
+      "recommendations": [
+        {
+          "id": "4",
+          "title": "The Hobbit",
+          "author": "J.R.R. Tolkien",
+          "genre": "fantasy",
+          "pages": 310,
+          "rating": 4.9,
+          "year": 1937,
+          "description": "A fantasy novel about the adventures of hobbit Bilbo Baggins."
+        }
+      ],
+      "generatedAt": "2025-11-30T08:51:04.107Z"
+    }
+  ]
+}
